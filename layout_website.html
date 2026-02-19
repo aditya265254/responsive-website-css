@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout of website</title>
+    <style>
+    html,body{
+        height: 100%;
+        width: 100%;
+    }
+    .parent_container{
+        height: 100%;
+        width: 100%;
+        background-color: lightblue;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        
+        flex-wrap: wrap;
+
+    }
+    .child1{
+        height: 200px;
+        width: 200px;
+        background-color: red;
+        border: 2px solid black;
+        margin: 4px;
+    }
+     .child2{
+        height: 200px;
+        width: 200px;
+        background-color: red;
+        border: 2px solid black;
+        margin: 4px;
+        
+    }
+    </style>
+</head>
+<body>
+    <div class="parent_container">
+        <div class="child1"></div>
+        <div class="child2"></div>
+    </div>
+    <!-- Position absolute ka use kar sakt h but usse wo responsive hone me dikkat kare ga is liye hu display flex use karenge -->
+
+    <!-- flex ka use karenge to jab hum responsive me screen ko chota karenge to apne aap sab chota bada ho ga  aur agr flex wrap kar denge to jyada chota hone pe element apas me ladenge nhi wo line by line ane lagenge -->
+    
+</body>
+</html>
